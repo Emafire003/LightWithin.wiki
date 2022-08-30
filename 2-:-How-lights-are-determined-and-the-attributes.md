@@ -1,0 +1,1 @@
+How a light is chosen and when, what are the different attributes and what they could mean etc
