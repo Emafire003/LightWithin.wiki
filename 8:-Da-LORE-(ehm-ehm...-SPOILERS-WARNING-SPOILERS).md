@@ -3,7 +3,7 @@ It's probably a draft of a draft, some elements might be changed AND you will sp
 
 {} = Author's (aka, me) ipotesis/draft++/comment 
 
-##### If you dare to proceed, 
+### If you dare to proceed, 
 
 ## What are the lights?
 The **lights** are mysterious beings that have appeard in the overworld a few tens of thousand years ago {20k/70k years?}, originally not interacting much with human {player?} beings. Or rather, this are the "lightligns" the "organic" beings (we don't yet know if they are organic or inorganic, but some evidece suggest they are kind of an hybrid of the two). 
