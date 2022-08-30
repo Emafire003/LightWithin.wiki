@@ -1,0 +1,1 @@
+Normal activation, all kind of triggers (maybe not light-specific ones like the elementals ecc), what button to press (well, it's V it's not that complicated) and other stuff like that
