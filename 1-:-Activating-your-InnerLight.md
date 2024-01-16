@@ -1,5 +1,5 @@
 # How to activate your InnerLight
-No need for finding nirvana or anything.
+No need to find nirvana or anything.
 
 Mostly, it boils down to: The light activates on its own, you just have the press the **V** button in order to release it! But, lets get a little more in depth.
 
