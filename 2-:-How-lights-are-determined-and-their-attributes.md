@@ -16,4 +16,13 @@ TODO ADD A LINK TO THE PAGE
 ### Target
 The second-most important attribute. It's responsible for chosing who/what will your light target if anything. It could be that you will be targeting yourself or your enemies. Not every target is available for each light type, for example the **Heal light** can't have e as `ENEMIES` target.
 
-The chance of having one particular target instead of another one is NOT homogeneous, meaning that some are more likely than others. These have a dedicated page too, remember to check it out
+The chance of having one particular target instead of another one is NOT homogeneous, meaning that some are more likely than others. These have a dedicated page too, remember to check it out.
+
+### Power
+Also known as power multiplier is a number from `1-10` that is used to scale your light's effect. The higher the stronger the effect. Most commonmy it's associated with the levels of the status effect granted by the lights or the damage dealt directly, but non only that. (For example in the Earthen light it used to check which structure to spawn and how big it will be)
+
+### Duration
+It's a number from `1-16` (1-F hexadecimal) and it also multiplied by a factor of 1.3 adjustable in the configuration file. This is the amount of time (in seconds) for which your light is active, usually meaning the duration of the status effects.
+
+### Cooldown
+This is the amount of time required to be able to trigger your light again. A number from 10-120 TODO CHECK TO MAKE SURE in seconds. It is represent as a status effect of a pale light with a small clock, and no milk won't get rid of it.
