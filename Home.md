@@ -11,7 +11,8 @@ ALTERNATIVE 2b) The target types and what they generally do
 4) Commands
 5) The items and the structures
 6) Other mechanisms ???
-7) Compatibility with other mods/interactions
+7) Compatibility with other mods/interaction
+8) miscellaneous for server owners like how to lock a light permissions etc
 
 ## Whats is this mod anyway?
 This mod adds a new mechanich called "InnerLights", which are special powers **UNIQUE** to every player. There are only a few "types" of light, but every innerlight, is different in power, duration, who the target is ecc...
