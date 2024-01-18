@@ -25,4 +25,4 @@ Also known as power multiplier is a number from `1-10` that is used to scale you
 It's a number from `1-16` (1-F hexadecimal) and it also multiplied by a factor of 1.3 adjustable in the configuration file. This is the amount of time (in seconds) for which your light is active, usually meaning the duration of the status effects.
 
 ### Cooldown
-This is the amount of time required to be able to trigger your light again. A number from 10-120 TODO CHECK TO MAKE SURE in seconds. It is represent as a status effect of a pale light with a small clock, and no milk won't get rid of it.
+This is the amount of time required to be able to trigger your light again. A number from 10-120 TODO CHECK TO MAKE SURE in seconds. It is represent as a status effect of a pale light with a small clock, and no milk won't get rid of it. You can also set a multiplier if you want to make it shorter or longer in the config file.
