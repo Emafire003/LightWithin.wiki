@@ -35,3 +35,27 @@ With this command you can get information of a player's light attributes. The fi
 - `lights` gives you info about the currently usable lights. (Deprecated, will remove it probably)
 
 The second argument is a player. 
+
+## /light reroll < target > < attribute >
+**Permission required:** `lightwithin.commands.reroll`
+
+This command allows you to randomly change the `target`'s attributes, by generating a random uuid and calculating the new light attributes base on that. You can use:
+- `all` to reroll everything, type, target etc.
+- `type` to reroll the light type (if the new type does not have the old target available a new one will be generated)
+- `target` to reroll the ligh target available for the current light type
+- `typeTarget` to reroll both the type and the target. 
+- `power` to reroll the power of the light
+- `duration` to reroll the duration of the light
+- `cooldown` to reroll the cooldown of the light
+
+## /light activate < target > [ delay ]
+**Permission required:** `lightwithin.commands.activate`
+
+This commands allows you to force-activate a light of a player, the `target`, bypassing cooldown and other restrictions. Optionally, you can add a `delay` in seconds after which the light will force activate. 
+
+## /light reset < target > [ confirm ]
+**Permission required:** `lightwithin.commands.reset`
+
+This commands will reset all of the light attributes of the target, by getting their uuid and re-calculating the attributes based on that. To prevent accidents, you will need to type the command again and `confirm` at the end of the command.
+
+This is useful if you mess around with the light set command or if the mod updates and adds a new light type and you want to see if the targets light ha changed.
