@@ -17,6 +17,8 @@ TODO ADD A LINK TO THE PAGE
 ### Target
 The second-most important attribute. It's responsible for chosing who/what will your light target if anything. It could be that you will be targeting yourself or your enemies. Not every target is available for each light type, for example the **Heal light** can't have e as `ENEMIES` target.
 
+More information (on the dedicate page)[https://github.com/Emafire003/LightWithin/wiki/3-:-The-light-Targets] of the wiki.
+
 The chance of having one particular target instead of another one is NOT homogeneous, meaning that some are more likely than others (depending on the light type).
 The distribution is roughly as it follows:
 - 5 possible target types: 39% 21% 16% 14% 8%
