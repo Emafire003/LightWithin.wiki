@@ -11,12 +11,19 @@ These are what makes your light unique. They are stored as NBT data for the play
 ### Type
 This determines the type of your light, and it's the main thing you will be looking at. It is the main effect of your light, the one that determines if it heals someone or it freezes them. They are discussed in detail in the dedicates page.
 
+Each of the light types present in 1.0.0 release have a 12.5% chance of appearing. Except the easter egg one.
 TODO ADD A LINK TO THE PAGE
 
 ### Target
 The second-most important attribute. It's responsible for chosing who/what will your light target if anything. It could be that you will be targeting yourself or your enemies. Not every target is available for each light type, for example the **Heal light** can't have e as `ENEMIES` target.
 
-The chance of having one particular target instead of another one is NOT homogeneous, meaning that some are more likely than others. These have a dedicated page too, remember to check it out.
+The chance of having one particular target instead of another one is NOT homogeneous, meaning that some are more likely than others (depending on the light type).
+The distribution is roughly as it follows:
+- 5 possible target types: 39% 21% 16% 14% 8%
+- 4 possible target types: 48% 21% 16% 14%
+- 3 possible target types: 48% 35.5% 16%
+- 2 possible target types: 64% 35.6%
+- And well, 100% for 1 target type
 
 ### Power
 Also known as power multiplier is a number from `1-10` that is used to scale your light's effect. The higher the stronger the effect. Most commonmy it's associated with the levels of the status effect granted by the lights or the damage dealt directly, but non only that. (For example in the Earthen light it used to check which structure to spawn and how big it will be)
@@ -25,4 +32,4 @@ Also known as power multiplier is a number from `1-10` that is used to scale you
 It's a number from `1-16` (1-F hexadecimal) and it also multiplied by a factor of 1.3 adjustable in the configuration file. This is the amount of time (in seconds) for which your light is active, usually meaning the duration of the status effects.
 
 ### Cooldown
-This is the amount of time required to be able to trigger your light again. A number from 10-120 TODO CHECK TO MAKE SURE in seconds. It is represent as a status effect of a pale light with a small clock, and no milk won't get rid of it. You can also set a multiplier if you want to make it shorter or longer in the config file.
+This is the amount of time required to be able to trigger your light again. A number from 10-170 in seconds. It is represent as a status effect of a pale light with a small clock, and no milk won't get rid of it. You can also set a multiplier if you want to make it shorter or longer in the config file.
