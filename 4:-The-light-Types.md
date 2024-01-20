@@ -91,6 +91,13 @@ Moreover, there is chance (10%) to make a critical hit. If this happens, the tar
  
 - **`ALL`**: Same as ENEMIES, but the damage done is more, configurable as well. It also targets everyone in the radious, and not just the enemies so watch out!
 
+<details>
+  <summary>Show Easter Egg</summary>
+  
+  ```There is also a "VARIANT" blazing light target, which is the same as enemies, but has Soul Fire instead of normal fire.```
+  
+</details>
+
 TODO add images gif and stuff
 
 
