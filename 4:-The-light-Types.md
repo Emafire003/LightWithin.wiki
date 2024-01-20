@@ -69,3 +69,27 @@ TODO add images gif and stuff
 
 A bit old
 [Demo video](https://youtu.be/fR4cRF6opM8)
+
+## ![blazing_light](https://github.com/Emafire003/LightWithin/assets/29462910/f71fbf5f-6aca-46fb-83ad-9d7388b607e9) Blazing light ![blazing_light](https://github.com/Emafire003/LightWithin/assets/29462910/f71fbf5f-6aca-46fb-83ad-9d7388b607e9)
+
+**Possible Target  Types:** `ENEMIES`, `ALL`
+
+**Trigger actions**: Attacking
+
+**Conditions:** 
+- **`ENEMIES`**: `Very low Health`, `Low armor durability`, `Ally low armor durability`, `Surrounded`, `Blazing conditions`
+- **`ALL`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Blazing conditions`
+
+Blazing conditions:
+- Being on fire
+- Being near of these blocks: LAVA, MAGMA_BLOCK, FIRE, SOUL_FIRE, TORCH, SOUL_TORCH, SOUL_WALL_TORCH, WALL_TORCH, CAMPFIRE, SOUL_CAMPFIRE
+- Holding one of this items: TORCH, FIRE_CHARGE, FLINT_AND_STEEL, CAMPFIRE, SOUL_CAMPFIRE, SOUL_TORCH, LAVA_BUCKET
+
+**Effect:**
+- **`ENEMIES`**: When activated, nearby enemies will be set on fire, damaged by fire of an amount equal to the Blazing base damage multiplied by the player's power multiplier. The terrain beneath the caster will be burnt, and a structure will spawn representing the burnt terrain, unless the structure spawning is turned off in the config. The player will recive the Fire Resistance effect for a duration equal to their light's duration. Both the player and the targets will be engulfed by Blazing light particles.
+Moreover, there is chance (10%) to make a critical hit. If this happens, the target is set on fire for more time and will recive more damage (configurable in the config file). A fire ring will also appear around the player, and a column of fire particles will spawn on the targets. A custom audio will also be played.
+ 
+- **`ALL`**: Same as ENEMIES, but the damage done is more, configurable as well. It also targets everyone in the radious, and not just the enemies so watch out!
+
+TODO add images gif and stuff
+
