@@ -154,7 +154,9 @@ Earthen conditions:
 
 TODO add images gif and stuff
 
-## Wind Light
+## ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9)
+ Wind Light ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9)
+
 
 **Possible Target  Types:** `SELF`, `ALLIES`, `VARIANT`
 
@@ -169,13 +171,9 @@ Wind conditions:
 - Being above sea level (y >= 64) and being able to see the sky
 - Being near multiple blocks of air
 
-
-TODO finish wind ligth
-
-
 **Effect:**
-- **`ALL`**: Same as ENEMIES, but will target everyone in range so be careful!
 - **`SELF`**: When activated the player will _dash_ in the direction they are looking, and they will get the Slow Falling, Speed and jump boost effect. The level of speed and jump boost is equal to the power multiplier divided by 1.5, whereas the strength of the dash is equal to the power multiplier. Cloud particles will be spawned beneath the player's feet, kind of like riding the wind. Upon activation the player will also be engulfed by Wind light particles.
-- **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the Frost resistance for the caster is reduced, configurable)
+- **`ALLIES`**: When activated the player's allies will get the Slow Falling, Speed and jump boost effect. The level of speed and jump boost is equal to the power multiplier divided by 1.5. The player will get the same, but with a lower level
+- **`VARIANT`**: When activated all entities around the player will be pushed away, the strenght of the push depends on the power multiplier. A burst of cloud particles will appear, along the Wind Particles around the player.
 
 TODO add images gif and stuff
