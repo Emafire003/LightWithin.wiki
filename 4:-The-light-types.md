@@ -1,0 +1,2 @@
+These are the core of the light and the mod, they are the main abilities that you activate and correspond to much of the fancy things happening around you. Beacuse of this, I suggest that instead of reading trough this you just play with the mod, and find out which light you have by "randomly" triggering it while playing. At least that's how it would work in my head. Having said this, here are all the details regarding the multiple light types of the mod:
+

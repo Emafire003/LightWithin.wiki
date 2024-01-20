@@ -1,1 +1,0 @@
-What the items do and how to get them and (futurely) the structures
