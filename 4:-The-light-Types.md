@@ -154,8 +154,7 @@ Earthen conditions:
 
 TODO add images gif and stuff
 
-##![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9) 
-Wind Light ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9)
+## ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9) Wind Light ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9)
 
 
 **Possible Target  Types:** `SELF`, `ALLIES`, `VARIANT`
