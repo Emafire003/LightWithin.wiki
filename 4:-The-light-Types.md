@@ -74,7 +74,7 @@ A bit old
 
 **Possible Target  Types:** `ENEMIES`, `ALL`
 
-**Trigger actions**: Attacking
+**Trigger actions**: Attacking, Burning
 
 **Conditions:** 
 - **`ENEMIES`**: `Very low Health`, `Low armor durability`, `Ally low armor durability`, `Surrounded`, `Blazing conditions`
@@ -93,3 +93,31 @@ Moreover, there is chance (10%) to make a critical hit. If this happens, the tar
 
 TODO add images gif and stuff
 
+
+## ![frost_light](https://github.com/Emafire003/LightWithin/assets/29462910/f8c677c8-8eb5-474f-a97d-0166b15a6a69) Frost light ![frost_light](https://github.com/Emafire003/LightWithin/assets/29462910/f8c677c8-8eb5-474f-a97d-0166b15a6a69)
+
+**Possible Target  Types:** `ENEMIES`, `ALL`, `ALLIES`, `SELF`
+
+**Trigger actions**: Getting attacked, Freezing
+
+**Conditions:** 
+- **`ENEMIES`**: `Very low health`, `Allies low health`, `Ally low armor durability`, `Low armor durability`, `Surrounded`, `Frost conditions`
+- **`ALL`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Frost conditions`
+- **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Frost conditions`
+- **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Ally low armor durability`, `Surrounded`, `Frost conditions`
+
+Frost conditions:
+- Freezing
+- Being near of these blocks: POWDER_SNOW, SNOW, ICE, PACKED_ICE, BLUE_ICE, SNOW, SNOW_BLOCK, POWDER_SNOW_CAULDRON
+- Holding one of this items: ICE, PACKED_ICE, BLUE_ICE, SNOW, SNOW_BLOCK, SNOWBALL, POWDER_SNOW_BUCKET
+
+**Effect:**
+- **`ENEMIES`**: When activated, nearby enemies will be frozen in Clear Ice, blocking all their movements and make them freeze like in powder snow thanks to the Frost status effect that lasts for the duration of the light's duration attribute. They will also be instantly damaged by an amount equal to the player's power multiplier (alone). A structure of snow and ice will also be spawned. 
+A snowflake of particles will also spawn around the caster, along with Frost light particles.
+- **`ALL`**: Same as ENEMIES, but will target everyone in range so be careful!
+- **`SELF`**: A wall of ice will spawn around the player, with the open end being oriented behind the player. They will also get the Freeze Resistance effect, for the duration of the light. It works like Fire resistance but against Frost damage. A snowflake of particles will also spawn around the caster, along with Frost light particles.
+- **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the Frost resistance for the caster is reduced, configurable)
+
+TODO add images gif and stuff
+
+*Trivia: This with the target Enemies is my favourite currently!*
