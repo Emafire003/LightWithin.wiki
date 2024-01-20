@@ -53,7 +53,7 @@ A little old
 
 **Possible Target  Types:** `SELF`, `ALLIES`, `VARIANT`
 
-**Trigger actions**: Attacking
+**Trigger actions**: Attacking, Ally getting attacked, 
 
 **Conditions:** 
 - **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`
@@ -74,7 +74,7 @@ A bit old
 
 **Possible Target  Types:** `ENEMIES`, `ALL`
 
-**Trigger actions**: Attacking, Burning
+**Trigger actions**: Attacking, Burning, Ally dying, Ally getting attacked
 
 **Conditions:** 
 - **`ENEMIES`**: `Very low Health`, `Low armor durability`, `Ally low armor durability`, `Surrounded`, `Blazing conditions`
@@ -105,7 +105,7 @@ TODO add images gif and stuff
 
 **Possible Target  Types:** `ENEMIES`, `ALL`, `ALLIES`, `SELF`
 
-**Trigger actions**: Getting attacked, Freezing
+**Trigger actions**: Getting attacked, Freezing, Ally dying
 
 **Conditions:** 
 - **`ENEMIES`**: `Very low health`, `Allies low health`, `Ally low armor durability`, `Low armor durability`, `Surrounded`, `Frost conditions`
@@ -128,3 +128,28 @@ A snowflake of particles will also spawn around the caster, along with Frost lig
 TODO add images gif and stuff
 
 *Trivia: This with the target Enemies is my favourite currently!*
+
+
+## ![earthen_light](https://github.com/Emafire003/LightWithin/assets/29462910/5b2e4b11-7bf1-42a9-91e0-93d43c390d2c) Earthen Light ![earthen_light](https://github.com/Emafire003/LightWithin/assets/29462910/5b2e4b11-7bf1-42a9-91e0-93d43c390d2c)
+
+**Possible Target  Types:** `SELF`, `ENEMIES`, `ALLIES`, `VARIANT`
+
+**Trigger actions**: Getting attacked
+
+**Conditions:** 
+- **`ENEMIES`**: `Very low health`, `Allies low health`, `Surrounded`, `Earthen conditions`
+- **`VARIANT`**: `Ally's Low Health`, `Very low Health`, `Surrounded`, `Earthen conditions`
+- **`SELF`**: `Low Health`, `Very low Health`, `Surrounded`, `Earthen conditions`
+- **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Surrounded`, `Earthen conditions`
+
+Earthen conditions:
+- Having 64 dirt blocks in the inventory (will be consumed)
+- Being near natural blocks, aka blocks that can be replaced by moss.
+
+**Effect:**
+- **`ENEMIES`**: When activated a deep sink hole will appear beneath the enemies, with dripstone spikes that will do additinal fall damage. If many enemies are too close, it will spawn a single pit for all of them, still making sure that they will fall. The enemies will also get hit by suffocation damge, with the amount equal to the power multiplier. They will also be affected by Mining fatigue for a duration equal to the light's duration, and with the level equal to the power multiplier. Shaking and dirt particles will appwar around the player, along with Earthen Light particles.
+- **`VARIANT`**: When activated, an Earthen Golem will spawn nearby. This golem will attack any entity that the player attacks, or any entity that attacks the player (allies included!). If the player hits it, it does not respond. If anyone else does, it will. The golem will not despawn, and is weaker than an Iron Golem, despite being similar. It also doesn't despawn and can be repaired with obsidian. Does not drop anything. Except punches.
+- **`SELF`**: Depending on the power multiplier level, a different structure will spawn. If the power level is low (<4), a small pillar with a small pit hole will appear around the player, who is then telported to the top of the pillar, securing a bit their position. If it's intermidiate (<7) a big pillar will appear around the player, teleported again to the top. If it's high (>=7) a big pillar with a big circular hole will spawn, creating a very advantagious position for the player (as long as they don't fall). They will also recive the Sturdy Rock effect, making them more resistant to knockback. The level of the effect is the power multiplier. Particles will be spawned around the structure, and also Earthen Light particles will appear around the player.
+- **`ALLIES`**: A protective rock wall will appear around the caster and their allies. The rock wall will also have an escape tunnel if the power multiplier is high enough ( >4 currently ). The player and their allies will also recive the Sturdy Rock effect, making them more resistant to knockback. The level of the effect is the power multiplier, for the caster it is reduced (configurable). Particles will be spawned around the structure, and also Earthen Light particles will appear around the player and their allies. 
+
+TODO add images gif and stuff
