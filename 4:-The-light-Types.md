@@ -147,9 +147,35 @@ Earthen conditions:
 - Being near natural blocks, aka blocks that can be replaced by moss.
 
 **Effect:**
-- **`ENEMIES`**: When activated a deep sink hole will appear beneath the enemies, with dripstone spikes that will do additinal fall damage. If many enemies are too close, it will spawn a single pit for all of them, still making sure that they will fall. The enemies will also get hit by suffocation damge, with the amount equal to the power multiplier. They will also be affected by Mining fatigue for a duration equal to the light's duration, and with the level equal to the power multiplier. Shaking and dirt particles will appwar around the player, along with Earthen Light particles.
+- **`ENEMIES`**: When activated a deep ravine will appear beneath the enemies, with dripstone spikes that will do additinal fall damage. If many enemies are too close, it will spawn a single pit for all of them, still making sure that they will fall. The enemies will also get hit by suffocation damge, with the amount equal to the power multiplier. They will also be affected by Mining fatigue for a duration equal to the light's duration, and with the level equal to the power multiplier. Shaking and dirt particles will appwar around the player, along with Earthen Light particles.
 - **`VARIANT`**: When activated, an Earthen Golem will spawn nearby. This golem will attack any entity that the player attacks, or any entity that attacks the player (allies included!). If the player hits it, it does not respond. If anyone else does, it will. The golem will not despawn, and is weaker than an Iron Golem, despite being similar. It also doesn't despawn and can be repaired with obsidian. Does not drop anything. Except punches.
 - **`SELF`**: Depending on the power multiplier level, a different structure will spawn. If the power level is low (<4), a small pillar with a small pit hole will appear around the player, who is then telported to the top of the pillar, securing a bit their position. If it's intermidiate (<7) a big pillar will appear around the player, teleported again to the top. If it's high (>=7) a big pillar with a big circular hole will spawn, creating a very advantagious position for the player (as long as they don't fall). They will also recive the Sturdy Rock effect, making them more resistant to knockback. The level of the effect is the power multiplier. Particles will be spawned around the structure, and also Earthen Light particles will appear around the player.
 - **`ALLIES`**: A protective rock wall will appear around the caster and their allies. The rock wall will also have an escape tunnel if the power multiplier is high enough ( >4 currently ). The player and their allies will also recive the Sturdy Rock effect, making them more resistant to knockback. The level of the effect is the power multiplier, for the caster it is reduced (configurable). Particles will be spawned around the structure, and also Earthen Light particles will appear around the player and their allies. 
+
+TODO add images gif and stuff
+
+## Wind Light
+
+**Possible Target  Types:** `SELF`, `ALLIES`, `VARIANT`
+
+**Trigger actions**: Getting attacked, Falling, Ally dying
+
+**Conditions:** 
+- **`SELF`**: `Low Health`, `Very low Health`, `Falling`, `Falling a lot`, `Surrounded`, `Wind conditions`
+- **`VARIANT`**: `Very low Health`, `Falling`, `Falling a lot`, `Surrounded`, `Wind conditions`
+- **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Falling`, `Ally Falling`, `Ally Falling a lot`, `Surrounded`, `Wind conditions`
+
+Wind conditions:
+- Being above sea level (y >= 64) and being able to see the sky
+- Being near multiple blocks of air
+
+
+TODO finish wind ligth
+
+
+**Effect:**
+- **`ALL`**: Same as ENEMIES, but will target everyone in range so be careful!
+- **`SELF`**: When activated the player will _dash_ in the direction they are looking, and they will get the Slow Falling, Speed and jump boost effect. The level of speed and jump boost is equal to the power multiplier divided by 1.5, whereas the strength of the dash is equal to the power multiplier. Cloud particles will be spawned beneath the player's feet, kind of like riding the wind. Upon activation the player will also be engulfed by Wind light particles.
+- **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the Frost resistance for the caster is reduced, configurable)
 
 TODO add images gif and stuff
