@@ -9,10 +9,9 @@ By analysing some sections of it, the attributes of each player's light are dete
 These are what makes your light unique. They are stored as NBT data for the players and consist in:
 
 ### Type
-This determines the type of your light, and it's the main thing you will be looking at. It is the main effect of your light, the one that determines if it heals someone or it freezes them. They are discussed in detail in the dedicates page.
+This determines the type of your light, and it's the main thing you will be looking at. It is the main effect of your light, the one that determines if it heals someone or it freezes them. They are discussed in detail in the [dedicated page](https://github.com/Emafire003/LightWithin/wiki/4:-The-light-Types).
 
 Each of the light types present in 1.0.0 release have a 12.5% chance of appearing. Except the easter egg one.
-TODO ADD A LINK TO THE PAGE
 
 ### Target
 The second-most important attribute. It's responsible for chosing who/what will your light target if anything. It could be that you will be targeting yourself or your enemies. Not every target is available for each light type, for example the **Heal light** can't have e as `ENEMIES` target.
