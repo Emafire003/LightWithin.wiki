@@ -189,7 +189,7 @@ TODO add images gif and stuff
 - **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Aqua conditions`
 - **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Ally low armor durability`, `Surrounded`, `Aqua conditions`
 
-Frost conditions:
+Aqua conditions:
 - Being under the rain or in water
 - Being near of these blocks: WATER, WATER_CAULDRON, CONDUIT, WET_SPONGE
 - Holding one of this items: WATER_BUCKET, GLASS_BOTTLE, HEART_OF_THE_SEA, NAUTILUS_SHELL, CONDUIT
