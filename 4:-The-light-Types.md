@@ -163,7 +163,7 @@ TODO add images gif and stuff
 
 **Conditions:** 
 - **`SELF`**: `Low Health`, `Very low Health`, `Falling`, `Falling a lot`, `Surrounded`, `Wind conditions`
-- **`VARIANT`**: `Very low Health`, `Falling`, `Falling a lot`, `Surrounded`, `Wind conditions`
+- **`ALL`**: `Very low Health`, `Falling`, `Falling a lot`, `Surrounded`, `Wind conditions`
 - **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Falling`, `Ally Falling`, `Ally Falling a lot`, `Surrounded`, `Wind conditions`
 
 Wind conditions:
@@ -172,7 +172,37 @@ Wind conditions:
 
 **Effect:**
 - **`SELF`**: When activated the player will _dash_ in the direction they are looking, and they will get the Slow Falling, Speed and jump boost effect. The level of speed and jump boost is equal to the power multiplier divided by 1.5, whereas the strength of the dash is equal to the power multiplier. Cloud particles will be spawned beneath the player's feet, kind of like riding the wind. Upon activation the player will also be engulfed by Wind light particles.
-- **`ALLIES`**: When activated the player's allies will get the Slow Falling, Speed and jump boost effect. The level of speed and jump boost is equal to the power multiplier divided by 1.5. The player will get the same, but with a lower level
-- **`VARIANT`**: When activated all entities around the player will be pushed away, the strenght of the push depends on the power multiplier. A burst of cloud particles will appear, along the Wind Particles around the player.
+- **`ALL`**: When activated all entities around the player will be pushed away, the strenght of the push depends on the power multiplier. The entities hit by this will also get the Slowness effect, with a level equal to half of the power multiplier. (They would have to endure against the wind). A burst of cloud particles will appear, along the Wind Particles around the player.
+- **`ALLIES`**: When activated the player's allies will get the Slow Falling, Speed and jump boost effect. The level of speed and jump boost is equal to the power multiplier divided by 1.5. The player will get the same, but with a lower level. Cloud particles will be spawned beneath the players feet, kind of like riding the wind. Upon activation the players will also be engulfed by Wind light particles.
 
 TODO add images gif and stuff
+
+## Aqua Light
+
+**Possible Target Types:** `ENEMIES`, `ALL`, `ALLIES`, `SELF`
+
+**Trigger actions**: Attacking, Drowning, Ally dying, Ally getting attacked
+
+**Conditions:** 
+- **`ENEMIES`**: `Low Health`, `Very low health`, `Ally low armor durability`, `Surrounded`, `Aqua conditions`
+- **`ALL`**: `Very low Health`, `Ally low armor durability`, `Surrounded`, `Aqua conditions`
+- **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Aqua conditions`
+- **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Ally low armor durability`, `Surrounded`, `Aqua conditions`
+
+Frost conditions:
+- Being under the rain or in water
+- Being near of these blocks: WATER, WATER_CAULDRON, .CONDUIT, WET_SPONGE
+- Holding one of this items: WATER_BUCKET, GLASS_BOTTLE, HEART_OF_THE_SEA, NAUTILUS_SHELL, CONDUIT
+
+TODO FINSIH THE AQUA LIGHT
+
+**Effect:**
+- **`ENEMIES`**: When activated, nearby enemies will be frozen in Clear Ice, blocking all their movements and make them freeze like in powder snow thanks to the Frost status effect that lasts for the duration of the light's duration attribute. They will also be instantly damaged by an amount equal to the player's power multiplier (alone). A structure of snow and ice will also be spawned. 
+A snowflake of particles will also spawn around the caster, along with Frost light particles.
+- **`ALL`**: Same as ENEMIES, but will target everyone in range so be careful!
+- **`SELF`**: A wall of ice will spawn around the player, with the open end being oriented behind the player. They will also get the Freeze Resistance effect, for the duration of the light. It works like Fire resistance but against Frost damage. A snowflake of particles will also spawn around the caster, along with Frost light particles.
+- **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the Frost resistance for the caster is reduced, configurable)
+
+TODO add images gif and stuff
+
+*Trivia: This with the target Enemies is my favourite currently!*
