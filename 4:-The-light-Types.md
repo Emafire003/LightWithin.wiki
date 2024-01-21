@@ -201,3 +201,26 @@ Aqua conditions:
 - **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the dolphin and conduit effects for the caster is reduced, configurable)
 
 TODO add images gif and stuff
+
+## ???
+<details>
+  <summary>Show the easter egg light</summary>
+  
+  ## ![frog_light](https://github.com/Emafire003/LightWithin/assets/29462910/f288d5a3-f511-4130-a849-73b3ee9a38cb) Frog Light ![frog_light](https://github.com/Emafire003/LightWithin/assets/29462910/f288d5a3-f511-4130-a849-73b3ee9a38cb)
+**Possible Target  Types:** `ALL`
+
+**Trigger actions**: Getting attacked, a frog attacking you, a frog getting attacked
+
+**Conditions:** 
+- **`ALL`**: `Low Health`, `Surrounded`
+
+**Effect:**
+- **`ALL`**: When activated, a number of frog equal to the the power multiplier + a random amount between 0 and 5 will spawn. With the color of the frogs being random. Everyone in the area will be damaged by magic of an amount equal to the number of frog spawned. Yes, prettu weird. Particles of Frog Light will also spawn. 
+
+*Trivia: Well, this is the first easter egg! And you spoiled it for yourself...*
+
+Well this light can be naturally obtained only if in the first part of your UUID you have the string "6f2e7" which is "frog" spelled as numbers of the letters of the alphabet. Yep. Not really likely, like in 100000000 generated UUID none had it. 
+
+You can still have fun with it using the commands!
+  
+</details>
