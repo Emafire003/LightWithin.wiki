@@ -177,7 +177,7 @@ Wind conditions:
 
 TODO add images gif and stuff
 
-## Aqua Light
+## ![aqua_light](https://github.com/Emafire003/LightWithin/assets/29462910/0b9add1a-bbc2-47ea-a745-70909179c358) Aqua Light ![aqua_light](https://github.com/Emafire003/LightWithin/assets/29462910/0b9add1a-bbc2-47ea-a745-70909179c358)
 
 **Possible Target Types:** `ENEMIES`, `ALL`, `ALLIES`, `SELF`
 
@@ -191,18 +191,13 @@ TODO add images gif and stuff
 
 Frost conditions:
 - Being under the rain or in water
-- Being near of these blocks: WATER, WATER_CAULDRON, .CONDUIT, WET_SPONGE
+- Being near of these blocks: WATER, WATER_CAULDRON, CONDUIT, WET_SPONGE
 - Holding one of this items: WATER_BUCKET, GLASS_BOTTLE, HEART_OF_THE_SEA, NAUTILUS_SHELL, CONDUIT
 
-TODO FINSIH THE AQUA LIGHT
-
 **Effect:**
-- **`ENEMIES`**: When activated, nearby enemies will be frozen in Clear Ice, blocking all their movements and make them freeze like in powder snow thanks to the Frost status effect that lasts for the duration of the light's duration attribute. They will also be instantly damaged by an amount equal to the player's power multiplier (alone). A structure of snow and ice will also be spawned. 
-A snowflake of particles will also spawn around the caster, along with Frost light particles.
-- **`ALL`**: Same as ENEMIES, but will target everyone in range so be careful!
-- **`SELF`**: A wall of ice will spawn around the player, with the open end being oriented behind the player. They will also get the Freeze Resistance effect, for the duration of the light. It works like Fire resistance but against Frost damage. A snowflake of particles will also spawn around the caster, along with Frost light particles.
-- **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the Frost resistance for the caster is reduced, configurable)
+- **`ENEMIES`**: When activated, nearby enemies will be launched into the air by a water column summoned below them. The height of the column depends on the power multiplier, after it has reached maximu height it will disappear letting the enemy fall down. If the power multiplier is high enough (>=5) a trident will also spawn, hitting the enemy while they're getting pulled up by the water. If it is even higher (>=8) a Lightning bolt will also struck them. Particles of Aqua light will appear around the player. 
+- **`ALL`**: TODO subject to change. Maybe the Drowneds should attack every other entity in range, like Johnny while having an higher chance of attacking the player's enemies.
+- **`SELF`**: Upon activation a water carpet will appear under the player's feet, along with the possibility of moving very quickly on it thanks to the Dolphin's Grace and Conduit Power effects. The level of the effects is equal to the power multiplier. Particles of Aqua light will appear around the player. 
+- **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the dolphin and conduit effects for the caster is reduced, configurable)
 
 TODO add images gif and stuff
-
-*Trivia: This with the target Enemies is my favourite currently!*
