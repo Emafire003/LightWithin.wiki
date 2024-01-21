@@ -41,9 +41,9 @@ If you are drowning, it will contribute to the trigger treshold. This is only us
 If you are under the effect of an Harmful potion effect (like Poison, Weakness and such) it will contribute to the trigger treshold.
 
 ## The actual events that start the checking-chain:
-- Being attacked, most common.
+- Getting attacked, most common.
 - Attacking
-- Ally being attacked
+- Ally getting attacked
 - Ally dying
 - Falling
 - Freezing
