@@ -43,6 +43,7 @@ If you are under the effect of an Harmful potion effect (like Poison, Weakness a
 ## The actual events that start the checking-chain:
 - Being attacked, most common.
 - Attacking
+- Ally being attacked
 - Ally dying
 - Falling
 - Freezing
