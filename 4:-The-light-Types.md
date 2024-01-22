@@ -202,6 +202,10 @@ Aqua conditions:
 
 TODO add images gif and stuff
 
+
+***
+
+
 <details>
   <summary>Show the easter egg light</summary>
   
