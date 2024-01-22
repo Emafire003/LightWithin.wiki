@@ -220,7 +220,7 @@ TODO add images gif and stuff
 **Effect:**
 - **`ALL`**: When activated, a number of frog equal to the the power multiplier + a random amount between 0 and 5 will spawn. With the color of the frogs being random. Everyone in the area will be damaged by magic of an amount equal to the number of frog spawned. Yes, prettu weird. Particles of Frog Light will also spawn. 
 
-*Trivia: Well, this is the first easter egg! And you spoiled it for yourself...*
+*Trivia: This is the first easter egg! And you spoiled it for yourself...*
 
 Well this light can be naturally obtained only if in the first part of your UUID you have the string "6f2e7" which is "frog" spelled as numbers of the letters of the alphabet. Yep. Not really likely, like in 100000000 generated UUID none had it. 
 
