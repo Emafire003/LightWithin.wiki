@@ -23,3 +23,7 @@ The current available permissions are:
 - "lightwithin.commands", 2 # It allows a player to use all light commands
 
 "2" represent the permission level required by vanilla minecraft, so it's command blocks, console, and /ops.
+
+# Replay Mod
+The runes are displayed when the player is in first person. The ReplayMod uses a sort of "spectator camera" entity to show the replay, so the runes would always be displayed by default.
+So I've implmented a fix to prevent this from happening. If the player is in "Replay Mode", aka viewing or editing a replay, the runes won't show.
