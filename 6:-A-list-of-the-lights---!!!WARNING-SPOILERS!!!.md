@@ -1,1 +1,0 @@
-A list of every light and what it does with pictures ecc 
