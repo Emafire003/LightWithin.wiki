@@ -1,1 +1,25 @@
-How lightwithin iteracts with other mods. (Well I may scrap this page at some point)
+# Decoration
+When your light activates, you glow. Minecraft doesn't allow to change the color on its own, so you can download and install the [ColoredGlowLib](https://www.curseforge.com/minecraft/mc-mods/coloredglowlib) mod, the latest version for fabric, and enjoy an even better effect. By downloading you will also help me a bit, since it's one of my mods.
+
+# Allies and Enemies
+I tried to make this mod compatible with most of the team/factions/guild/parties etc. mods currently available, so you are free to chose whichever you want, in order to establish who's a foe and who's an ally. Currently compatible options include:
+- Factions
+- Argonauts (both parties and guilds)
+- Open Parties And Claims
+- FTBTeams
+
+And of course vanilla minecraft /team
+
+# Permissions
+Permissions to use the commands are currently implemented, and any mod that provides permission capabilities such as LuckPerms should do the trick.
+The current available permissions are: 
+- "lightwithin.commands.get", 2 # Allows for the use of /light get command
+- "lightwithin.commands.set", 2 # Allows for the use of /light set command
+- "lightwithin.commands.reroll", 2 # Allows for the use of /light reroll command
+- "lightwithin.commands.reset", 2 # Allows for the use of /light reset command
+- "lightwithin.commands.reload", 2 # Allows for the use of /light reload command
+- "lightwithin.commands.activate", 2 # Allows for the use of /light activate command
+
+- "lightwithin.commands", 2 # It allows a player to use all light commands
+
+"2" represent the permission level required by vanilla minecraft, so it's command blocks, console, and /ops.
