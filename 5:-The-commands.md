@@ -53,6 +53,12 @@ This command allows you to randomly change the `target`'s attributes, by generat
 
 This commands allows you to force-activate a light of a player, the `target`, bypassing cooldown and other restrictions. Optionally, you can add a `delay` in seconds after which the light will force activate. 
 
+## /light ready < target > [ delay ]
+**Permission required:** `lightwithin.commands.ready`
+
+This commands allows you to force-ready a light of a player, the `target`, bypassing cooldown and other restrictions. Optionally, you can add a `delay` in seconds after which the light will force activate. This differs from the activate commands because the player still needs to press the button to activate the power.
+
+
 ## /light reset < target > [ confirm ]
 **Permission required:** `lightwithin.commands.reset`
 
