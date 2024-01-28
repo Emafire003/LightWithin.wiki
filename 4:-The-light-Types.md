@@ -77,8 +77,8 @@ A bit old
 **Trigger actions**: Attacking, Burning, Ally dying, Ally getting attacked
 
 **Conditions:** 
-- **`ENEMIES`**: `Very low Health`, `Low armor durability`, `Ally low armor durability`, `Surrounded`, `Blazing conditions`
-- **`ALL`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Blazing conditions`
+- **`ENEMIES`**: `Very low Health`, `Low armor durability`, `Ally low armor durability`, `Surrounded`, `Blazing conditions`, `Being on fire`
+- **`ALL`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Blazing conditions`, `Being on fire`
 
 Blazing conditions:
 - Being on fire
@@ -108,10 +108,10 @@ TODO add images gif and stuff
 **Trigger actions**: Getting attacked, Freezing, Ally dying
 
 **Conditions:** 
-- **`ENEMIES`**: `Very low health`, `Allies low health`, `Ally low armor durability`, `Low armor durability`, `Surrounded`, `Frost conditions`
-- **`ALL`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Frost conditions`
-- **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Frost conditions`
-- **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Ally low armor durability`, `Surrounded`, `Frost conditions`
+- **`ENEMIES`**: `Very low health`, `Allies low health`, `Ally low armor durability`, `Low armor durability`, `Surrounded`, `Freezing,` `Frost conditions`
+- **`ALL`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Freezing,` `Frost conditions`
+- **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Freezing,` `Frost conditions`
+- **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Ally low armor durability`, `Freezing,` `Surrounded`, `Frost conditions`
 
 Frost conditions:
 - Freezing
@@ -184,10 +184,10 @@ TODO add images gif and stuff
 **Trigger actions**: Attacking, Drowning, Ally dying, Ally getting attacked
 
 **Conditions:** 
-- **`ENEMIES`**: `Low Health`, `Very low health`, `Ally low armor durability`, `Surrounded`, `Aqua conditions`
-- **`ALL`**: `Very low Health`, `Ally low armor durability`, `Surrounded`, `Aqua conditions`
-- **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Aqua conditions`
-- **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Ally low armor durability`, `Surrounded`, `Aqua conditions`
+- **`ENEMIES`**: `Low Health`, `Very low health`, `Ally low armor durability`, `Surrounded`, `Drowning`, `Aqua conditions`
+- **`ALL`**: `Very low Health`, `Ally low armor durability`, `Surrounded`, `Drowning`, `Aqua conditions`
+- **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Drowning`, `Aqua conditions`
+- **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Ally low armor durability`, `Drowning`, `Surrounded`, `Aqua conditions`
 
 Aqua conditions:
 - Being under the rain or in water
