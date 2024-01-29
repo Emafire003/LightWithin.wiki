@@ -21,8 +21,13 @@ Having said this, here are all the details regarding the multiple light types of
 - **`ALLIES`**: When activated, any nearby allies with low health (or not, configurable in the config) will recive a Regeneration status effect, with power and duration equal to the player's power multiplier and duration attributes. The player will instead recive the same status effect but with the power reduced (configurable). Particles of Heal light will spawn around the player and allies.
 - **`VARIANT`**: When activated, the player and any passive entity nearby will be cleard of any harmful status effect (except Ligth Fatigue), such as poison, weakness and such. Particles of Heal light will spawn around the player and the entities.
 
-TODO add some images/gifs/videos
-
+<details>
+  <summary>Show Images</summary>
+  
+  ![heal1](https://cdn.modrinth.com/data/f8LsKKPu/images/5de637c4604808ceeaee855c7605790dd0091bba.png)
+![heal2](https://cdn.modrinth.com/data/f8LsKKPu/images/f2de7b9172329ee5731fb56440818bbf34fecc62.png)
+  
+</details>
 [Demo video](https://youtu.be/n2U2m_OYyW8) (a bit old)
 
 *Trivia: This was the first light that was developed!*
@@ -42,7 +47,12 @@ TODO add some images/gifs/videos
 - **`ALLIES`**: When activated, any nearby allies with low health (or not, configurable in the config) will recive a Defence status effect, with power and duration equal to the player's power multiplier and duration attributes. The player will instead recive the same status effect but with the power reduced (configurable). Particles of Defence light will spawn around the player and allies.
 - **`VARIANT`**: When activated, any passive mob nearby, and the player if they are on very low health, will recive a Resistance status effect, with power and duration equal to the player's power multiplier and duration attributes. Particles of Defence light will spawn around the player.
 
-TODO add images gif and stuff
+<details>
+  <summary>Show Images</summary>
+  
+  ![def1](https://cdn.modrinth.com/data/f8LsKKPu/images/c8d9da44a858263da60cf11b26c579094aa23c39.png)
+  
+</details>
 
 A little old
 [Demo video](https://youtu.be/vaMZ8sPw9bY)
@@ -65,7 +75,13 @@ A little old
 - **`ALLIES`**: When activated, any nearby allies with low health (or not, configurable in the config) will recive a Strength status effect, with power and duration equal to the player's power multiplier and duration attributes. The player will instead recive the same status effect but with the power reduced (configurable). Particles of Defence light will spawn around the player and allies.
 - **`VARIANT`**: When activated, the player will recive a Mining Speed status effect, meant to increase the attack speed, with power and duration equal to the player's power multiplier and duration attributes. Particles of Strength light will spawn around the player.
 
-TODO add images gif and stuff
+<details>
+  <summary>Show Images</summary>
+  
+  ![str1](https://cdn.modrinth.com/data/f8LsKKPu/images/e964cf9fb899e35cbe1157cfef0d2e70b3909407.png)
+  ![str2](https://cdn.modrinth.com/data/f8LsKKPu/images/a4a4cfa4da7476c164c8026b5c220a3b22ec43de.png)
+  
+</details>
 
 A bit old
 [Demo video](https://youtu.be/fR4cRF6opM8)
@@ -98,7 +114,12 @@ Moreover, there is chance (10%) to make a critical hit. If this happens, the tar
   
 </details>
 
-TODO add images gif and stuff
+<details>
+  <summary>Show Images</summary>
+  
+  ![blazing1](https://cdn.modrinth.com/data/f8LsKKPu/images/f3d627bede6f1990f96690a15ab4a41e9a12a714.png)
+
+</details>
 
 
 ## ![frost_light](https://github.com/Emafire003/LightWithin/assets/29462910/f8c677c8-8eb5-474f-a97d-0166b15a6a69) Frost light ![frost_light](https://github.com/Emafire003/LightWithin/assets/29462910/f8c677c8-8eb5-474f-a97d-0166b15a6a69)
@@ -125,7 +146,13 @@ A snowflake of particles will also spawn around the caster, along with Frost lig
 - **`SELF`**: A wall of ice will spawn around the player, with the open end being oriented behind the player. They will also get the Freeze Resistance effect, for the duration of the light. It works like Fire resistance but against Frost damage. A snowflake of particles will also spawn around the caster, along with Frost light particles.
 - **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the Frost resistance for the caster is reduced, configurable)
 
-TODO add images gif and stuff
+<details>
+  <summary>Show Images</summary>
+  
+  ![frost1](https://cdn.modrinth.com/data/f8LsKKPu/images/4237ec9db6973f0e757741d2d22c53d384b1856e.png)
+![frost2](https://cdn.modrinth.com/data/f8LsKKPu/images/8bab1f6a7b9e0feff4edbf2a802f21183b9c10e4.png)
+
+</details>
 
 *Trivia: This with the target Enemies is my favourite currently!*
 
@@ -152,7 +179,12 @@ Earthen conditions:
 - **`SELF`**: Depending on the power multiplier level, a different structure will spawn. If the power level is low (<4), a small pillar with a small pit hole will appear around the player, who is then telported to the top of the pillar, securing a bit their position. If it's intermidiate (<7) a big pillar will appear around the player, teleported again to the top. If it's high (>=7) a big pillar with a big circular hole will spawn, creating a very advantagious position for the player (as long as they don't fall). They will also recive the Sturdy Rock effect, making them more resistant to knockback. The level of the effect is the power multiplier. Particles will be spawned around the structure, and also Earthen Light particles will appear around the player.
 - **`ALLIES`**: A protective rock wall will appear around the caster and their allies. The rock wall will also have an escape tunnel if the power multiplier is high enough ( >4 currently ). The player and their allies will also recive the Sturdy Rock effect, making them more resistant to knockback. The level of the effect is the power multiplier, for the caster it is reduced (configurable). Particles will be spawned around the structure, and also Earthen Light particles will appear around the player and their allies. 
 
-TODO add images gif and stuff
+<details>
+  <summary>Show Images</summary>
+  
+  ![earthen1](https://cdn.modrinth.com/data/f8LsKKPu/images/61b31a58d3815956bbeccff8a97dcf3620a30491.png)
+![eartthen2](https://cdn.modrinth.com/data/f8LsKKPu/images/57a30b15cb12af2a41133df230b0b34b32943612.jpeg)
+</details>
 
 ## ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9) Wind Light ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9)
 
@@ -175,7 +207,12 @@ Wind conditions:
 - **`ALL`**: When activated all entities around the player will be pushed away, the strenght of the push depends on the power multiplier. The entities hit by this will also get the Slowness effect, with a level equal to half of the power multiplier. (They would have to endure against the wind). A burst of cloud particles will appear, along the Wind Particles around the player.
 - **`ALLIES`**: When activated the player's allies will get the Slow Falling, Speed and jump boost effect. The level of speed and jump boost is equal to the power multiplier divided by 1.5. The player will get the same, but with a lower level. Cloud particles will be spawned beneath the players feet, kind of like riding the wind. Upon activation the players will also be engulfed by Wind light particles.
 
-TODO add images gif and stuff
+<details>
+  <summary>Show Images</summary>
+  
+  ![wind1](https://cdn.modrinth.com/data/f8LsKKPu/images/91eb5ba983b5d8eb91f5fb0dc4a4334dd701223c.png)
+
+</details>
 
 ## ![aqua_light](https://github.com/Emafire003/LightWithin/assets/29462910/0b9add1a-bbc2-47ea-a745-70909179c358) Aqua Light ![aqua_light](https://github.com/Emafire003/LightWithin/assets/29462910/0b9add1a-bbc2-47ea-a745-70909179c358)
 
@@ -200,7 +237,13 @@ Aqua conditions:
 - **`SELF`**: Upon activation a water carpet will appear under the player's feet, along with the possibility of moving very quickly on it thanks to the Dolphin's Grace and Conduit Power effects. The level of the effects is equal to the power multiplier. Particles of Aqua light will appear around the player. 
 - **`ALLIES`**: Same as SELF, but will target allies as well! (The duration of the dolphin and conduit effects for the caster is reduced, configurable)
 
-TODO add images gif and stuff
+<details>
+  <summary>Show Images</summary>
+  
+  ![aqua1](https://cdn.modrinth.com/data/f8LsKKPu/images/61eb1d882e3fb822c528cd0013e43e7a1ddd38b2.png)
+![aqua2](https://cdn.modrinth.com/data/f8LsKKPu/images/6253c727649bbab788c2a280d8bf6abc357304e4.png)
+
+</details>
 
 
 ***
