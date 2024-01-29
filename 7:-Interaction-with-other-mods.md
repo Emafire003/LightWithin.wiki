@@ -3,10 +3,10 @@ When your light activates, you glow. Minecraft doesn't allow to change the color
 
 # Allies and Enemies
 I tried to make this mod compatible with most of the team/factions/guild/parties etc. mods currently available, so you are free to chose whichever you want, in order to establish who's a foe and who's an ally. Currently compatible options include:
-- Factions
-- Argonauts (both parties and guilds)
-- Open Parties And Claims
-- FTBTeams
+- [Factions](https://modrinth.com/mod/factions)
+- [Argonauts](https://modrinth.com/mod/argonauts) (both parties and guilds)
+- [Open Parties And Claims](https://modrinth.com/mod/open-parties-and-claims)
+- [FTBTeams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-fabric)
 
 And of course vanilla minecraft /team
 
