@@ -19,6 +19,7 @@ The current available permissions are:
 - "lightwithin.commands.reset", 2 # Allows for the use of /light reset command
 - "lightwithin.commands.reload", 2 # Allows for the use of /light reload command
 - "lightwithin.commands.activate", 2 # Allows for the use of /light activate command
+- "lightwithin.commands.ready", 2 # Allows for the use of /light ready command
 
 - "lightwithin.commands", 2 # It allows a player to use all light commands
 
