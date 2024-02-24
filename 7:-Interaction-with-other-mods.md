@@ -27,12 +27,14 @@ The current available permissions are:
 
 # World protecion (worldgurad-likes)
 If you run a server you may want to restrict the light activation in certain areas, or at least block the spawning of structures in those regions. 
-That's why compatibility with Flan and YetAnotherWorldProtector has been added. 
+That's why compatibility with [Flan](https://modrinth.com/mod/flan) and [YetAnotherWorldProtector](https://modrinth.com/mod/yawp) has been added. 
 
 ### Flan
 There are custom rules togglable in the menu. It is advised to allow their use only by admins, since players should still be able to attack each other with their lights, so it wouldn't be fare for just the owners of the claim to be able to use the lights. 
 
 The flag names are: `ACTIVATE_LIGHT` to allow/disallow light activation, and `LIGHT_GRIEFING` to allow/disallow the spawning of structures-
+
+Note: not available yet for 1.20.4!
 
 ### Yawp
 Since it's not possible yet to add custom flags, the `no-pvp` one will also disable light activation, whereas `break-blocks` will also disable lights spawning structures
