@@ -101,6 +101,8 @@ Blazing conditions:
 - Being near of these blocks: LAVA, MAGMA_BLOCK, FIRE, SOUL_FIRE, TORCH, SOUL_TORCH, SOUL_WALL_TORCH, WALL_TORCH, CAMPFIRE, SOUL_CAMPFIRE
 - Holding one of this items: TORCH, FIRE_CHARGE, FLINT_AND_STEEL, CAMPFIRE, SOUL_CAMPFIRE, SOUL_TORCH, LAVA_BUCKET
 
+The blocks and items are configurable in the Trigger config file!
+
 **Effect:**
 - **`ENEMIES`**: When activated, nearby enemies will be set on fire, damaged by fire of an amount equal to the Blazing base damage multiplied by the player's power multiplier. The terrain beneath the caster will be burnt, and a structure will spawn representing the burnt terrain, unless the structure spawning is turned off in the config. The player will recive the Fire Resistance effect for a duration equal to their light's duration. Both the player and the targets will be engulfed by Blazing light particles.
 Moreover, there is chance (10%) to make a critical hit. If this happens, the target is set on fire for more time and will recive more damage (configurable in the config file). A fire ring will also appear around the player, and a column of fire particles will spawn on the targets. A custom audio will also be played.
@@ -138,6 +140,8 @@ Frost conditions:
 - Freezing
 - Being near of these blocks: POWDER_SNOW, SNOW, ICE, PACKED_ICE, BLUE_ICE, SNOW, SNOW_BLOCK, POWDER_SNOW_CAULDRON
 - Holding one of this items: ICE, PACKED_ICE, BLUE_ICE, SNOW, SNOW_BLOCK, SNOWBALL, POWDER_SNOW_BUCKET
+
+The blocks and items are configurable in the Trigger config file!
 
 **Effect:**
 - **`ENEMIES`**: When activated, nearby enemies will be frozen in Clear Ice, blocking all their movements and make them freeze like in powder snow thanks to the Frost status effect that lasts for the duration of the light's duration attribute. They will also be instantly damaged by an amount equal to the player's power multiplier (alone). A structure of snow and ice will also be spawned. 
@@ -200,7 +204,7 @@ Earthen conditions:
 
 Wind conditions:
 - Being above sea level (y >= 64) and being able to see the sky
-- Being near multiple blocks of air
+- Being near multiple blocks of air. You can change which blocks count as air in the Trigger config file
 
 **Effect:**
 - **`SELF`**: When activated the player will _dash_ in the direction they are looking, and they will get the Slow Falling, Speed and jump boost effect. The level of speed and jump boost is equal to the power multiplier divided by 1.5, whereas the strength of the dash is equal to the power multiplier. Cloud particles will be spawned beneath the player's feet, kind of like riding the wind. Upon activation the player will also be engulfed by Wind light particles.
@@ -230,6 +234,8 @@ Aqua conditions:
 - Being under the rain or in water
 - Being near of these blocks: WATER, WATER_CAULDRON, CONDUIT, WET_SPONGE
 - Holding one of this items: WATER_BUCKET, GLASS_BOTTLE, HEART_OF_THE_SEA, NAUTILUS_SHELL, CONDUIT
+
+The blocks and items are configurable in the Trigger config file!
 
 **Effect:**
 - **`ENEMIES`**: When activated, nearby enemies will be launched into the air by a water column summoned below them. The height of the column depends on the power multiplier, after it has reached maximu height it will disappear letting the enemy fall down. If the power multiplier is high enough (>=5) a trident will also spawn, hitting the enemy while they're getting pulled up by the water. If it is even higher (>=8) a Lightning bolt will also struck them. Particles of Aqua light will appear around the player. 
