@@ -3,6 +3,8 @@ No need to find nirvana or anything.
 
 Mostly, it boils down to: The light activates on its own, you just have the press the **V** button in order to release it! But, lets get a little more in depth.
 
+From version 1.1.0 you will be able to activate your light using Light Charges as well. More on that below!
+
 ## When is a light ready to activate?
 The mod constantly checks for events and situations that would put the player in danger. Once enough of these events occour at the same time, it makes the light available to be activated by the player (sending a "LightReadyPacket"), assuming they aren't in a cooldown, in which case it does nothing.
 
@@ -50,3 +52,5 @@ If you are under the effect of an Harmful potion effect (like Poison, Weakness a
 - Burining
 - Drowning
 
+## Using Light Charges
+Update 1.1.0 introduced a new way to trigger your light. This is done by using LightCharges, TODO
