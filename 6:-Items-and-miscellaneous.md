@@ -25,6 +25,10 @@ This berry will read your InnerLight, and tell you how "it's made up", aka what 
 - **Luxintus chances:** 7% defualt (1) (Mineshaft(1 or 2), Igloo, shipwreck, dungeon, pillager), deepdark 12% chance, library 12% 
 - **LuxMutua chances:** 2% defualt (1) (Mineshaft, Igloo, dungeon, library), 3% shipwreck, 7% deep dark (1 or 2), 0% pillager EndCity all +1%
 
+# BottledLight ![bottled_light_item](https://github.com/Emafire003/LightWithin/assets/29462910/8f4710ae-116d-4675-9a87-3ba5055665df)
+This is a special item that will allow you to gain LightCharges. It can either be made in a "Natural" way, or an "Alchemist-explosive" way.
+TODO finish
+
 # Blocks added
 ## Clear Ice
 The clear ice a custom block spawned with the Frost Light, and it's similar to the Frosted Ice, spawned when using the Frost Walker enchantment. In fact, it will melt after the light of the caster has worn off, and it will leave beahind a little puff of snow particles. It is also highly transperent to let you see who or what is trapped into the ice, and is also trasparent, so entities won't suffocate inside it. It cannot be obtained in survival.
