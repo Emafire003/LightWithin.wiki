@@ -22,6 +22,10 @@ You can use it make the **Luxintus Berry Powder** which you can use to brew a Bo
 
 This berry will read your InnerLight, and tell you its secrets. When you eat a magical screen will open, and you will be able to get information on what type of InnerLight you have, what target, and their respective ingredients to be used in Bottled Light brewing!
 
+<details>
+  <summary>Show Demo</summary>
+  
+</details>
 
 ### The chances of finding each berry and where
 - **Luxcognita chances**: 23% defualt (1 or 2) (Mineshaft, Igloo,dungeon, pillager), 27% shipwreck (only 1) deepdark 35%, library 50% 
