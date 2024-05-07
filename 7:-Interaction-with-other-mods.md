@@ -41,6 +41,9 @@ Since it's not possible yet to add custom flags, the `no-pvp` one will also disa
 
 You can also set the default option of weather or not lights are "activatable" by default or not in the config file.
 
+# Config GUI
+You can modify the client side settings of the mod using YACL and ModMenu
+
 # Replay Mod
 The runes are displayed when the player is in first person. The ReplayMod uses a sort of "spectator camera" entity to show the replay, so the runes would always be displayed by default.
 So I've implmented a fix to prevent this from happening. If the player is in "Replay Mode", aka viewing or editing a replay, the runes won't show.
