@@ -15,8 +15,10 @@ With this command you can set a light attribute for a player to a specific value
 - The `target` of the light, but only if it's availabe for that light. (For example you can't set VARIANT to BLAZING)
 - The `power` of the light, limited between 1 and 10
 - The `duration` of the light, minimum 1
-- The `cooldown` of the light, limited between 1-120
+- The `max_cooldown` of the light, limited between 1-120
 - The `locked` status of the light. If set to true, the player won't be able to activate the light no matter what. 
+- The `hasNaturallyTriggered` status of the light. If set to true, the player will be able to use LightCharges, if false they will first need to trigger their light in a natural way. After they have done that, they will be able to use LightCharges.
+- The `max_charges` of the light, limited between 0-9
 
 The first argument is one of the values above, the second one it's the target of this change and can be a player or multiple ones. The third one is the value you want the new attribute to have.
 
@@ -24,7 +26,7 @@ The first argument is one of the values above, the second one it's the target of
 **Permission required:** `lightwithin.commands.get`
 
 With this command you can get information of a player's light attributes. The first argument can be:
-- `all` which is going to give you information on all the attributes
+- `all` which is going to give you information on all the attributes. It will also tell the unmodified/original values of each attribute.
 - `type` of the light
 - `target` of the light
 - `power` of the light
@@ -65,3 +67,8 @@ This commands allows you to force-ready a light of a player, the `target`, bypas
 This commands will reset all of the light attributes of the target, by getting their uuid and re-calculating the attributes based on that. To prevent accidents, you will need to type the command again and `confirm` at the end of the command.
 
 This is useful if you mess around with the light set command or if the mod updates and adds a new light type and you want to see if the targets light ha changed.
+
+## /light charge < add|remove|get|fill|empty > < target > [amount]
+**Permission required:** `lightwithin.commands.charge`
+
+With this command you can set how many light charges a player has. You won't be able to add more charges than the player's max_light_charges attribute.
