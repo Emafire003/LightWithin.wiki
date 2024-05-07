@@ -14,11 +14,14 @@ This one, will "mix up" your innerlight, allowing you to change its type. The ch
 
 This magical berry will replenish, or even saturate, your InnerLight, and it will trigger it right away, regardless of the cooldown or the conditions needed to activate it. 
 
+You can use it make the **Luxintus Berry Powder** which you can use to brew a Bottled Light artificially!
+
 *Trivia: First berry to have developed, and the only one originally planned*
 
 ### Luxcognita Berry ![luxcogni](https://user-images.githubusercontent.com/29462910/171920418-17c52b5a-0fa5-497b-94a8-7e5d3ea7c3c4.png) 
 
-This berry will read your InnerLight, and tell you how "it's made up", aka what does it do, before activating it. More specifically, it will display a pharse (in the Action bar) that kind of describes your InnerLight type. 
+This berry will read your InnerLight, and tell you its secrets. When you eat a magical screen will open, and you will be able to get information on what type of InnerLight you have, what target, and their respective ingredients to be used in Bottled Light brewing!
+
 
 ### The chances of finding each berry and where
 - **Luxcognita chances**: 23% defualt (1 or 2) (Mineshaft, Igloo,dungeon, pillager), 27% shipwreck (only 1) deepdark 35%, library 50% 
@@ -38,6 +41,8 @@ The more dangerous and complex, *"Alchemist"* method. You can brew some bottled 
 3. Now you have your basic BottledLight, but don't try to use it yet! You will now need to add an ingredient corresponding to your LightType and one corresponding to your TargetType. You can try to guess the item, use a Luxmutua berry, or look it up on the wiki in the Light Types section. Same thing for the Target ingredient.
 4. Once this process is compleated, you have obtained a usable BottledLight. A walk in park right? Well, be sure to only use the BottledLight crafted for your own LightType, otherwise, well... interesting reactions may occour... and they won't be pleasant! KABOOM!
 
+### Luxintus Berry powder
+It is obtain by letting an anvil fall onto a Luxintus Berry. It can be used as a brewing ingredient as stated above!
 
 # Blocks added
 ## Clear Ice
