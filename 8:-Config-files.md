@@ -1,11 +1,14 @@
 # The Configuration files
-There are three configuration files, the first one is a more general one, while the other two serve the purpose of balacing the light's effects and triggering methods. They are located in the `/config/lightwithin` folder, like most other mods. They are in `.yml` which supports comments and you can edit them using a program like Notepad++. Since almost all of this settings are server side, implementig a GUI would not be very useful, and as such it is not currently planned. 
+There are three configuration files, the first one is a more general one, while the other two serve the purpose of balacing the light's effects and triggering methods. They are located in the `/config/lightwithin` folder, like most other mods. They are in `.yml` which supports comments and you can edit them using a program like Notepad++. 
+
+Only the `client_config.yml` has a GUI, that you can open while using YACL and ModMenu.
+Since all of the other settings are server side, implementig a GUI would not be very useful for all the other files.
 
 For each setting there is a comment above it, explaining what the setting does and the default value of the setting, along what type of parameter it is. (For example it will tell you that it's boolean value, so true or false, or instead Integer number)
 
 If the config gets corrupted, or changes, or somethig goes wrong, it will be renamed to `<configname>_corruptedorold.yml`, and a new clean version will be generated, allowing the mod to load. You can then see what went wrong and manually change the values from the old config to the new one.
 
-Here you will find a sample of each one of them, updated to the 1.0.0 version of the mod:
+Here you will find a sample of each one of them, updated to the 1.1.0 version of the mod:
 
 ## LightWithin Config (General one)
 <details>
@@ -13,7 +16,8 @@ Here you will find a sample of each one of them, updated to the 1.0.0 version of
 
 ```yaml
 #The version of the config. DO NOT CHANGE IT :D | default= 1 | type= Integer
-version:1
+#The version of the config. DO NOT CHANGE IT :D | default= 4 | type= Integer
+version:4
 
 #The box radius in which other entities (such as allies or targets) will be searched | default= 6 | type= Integer
 area_of_search_for_entities:6
@@ -46,7 +50,7 @@ luxmutua_bypass_cooldown:false
 
 #Should being surrounded be considered to trigger light? | default= true | type= Boolean
 check_surrounded:true
-#How many hostile entities need to be near a player to be considered surrounded? | default= 5 | type= Integer
+#How many hostile entities needs to be near a player to be considered surrounded? | default= 5 | type= Integer
 surrounded_amount:5
 #When checking if allies are surrounded, how much to multiply the default value above? | default= 2.0 | type= Double
 surrounded_allies_multiplier:2.0
@@ -83,25 +87,39 @@ should_check_blocks:true
 structure_griefing:true
 #If set to false will prevent lights from spawning structures that are not fundamental for the light's effect. For example Earthen Light's structures will STILL SPAWN (I'd suggest leaving it to true) | default= true | type= Boolean
 non_fundamental_structure_griefing:true
+#Should structures be replaced after a while by the old terrain? Setting this to true may impact performance! | default= true | type= Boolean
+replaceable_structures:true
+#Should structures essential to the effect of the light, such as Earthen light's pillars and ravines be kept if replaceable_structures is true? (aka the terrain won't regenerate) | default= true | type= Boolean
+keep_essentials_structures:true
+
 #Should a message be sent the target of a command, such us when changing its innerlight? | default= true | type= Boolean
 command_target_feedback:true
-#Should the InnerLight be compleatly resetted upon joining the server/world again? Useful after an update of the mod that added new Light Types | default= false | type= Boolean
+#Should the InnerLight be completely resetted upon joining the server/world again? Useful after an update of the mod that added new Light Types | default= false | type= Boolean
 reset_on_join:false
-#Should the light be activated without the player needing to press the button? (Suggestion: keep it to false) CLIENT SIDE | default= false | type= Boolean
+#Allow players to auto activate their light if they want to | default= false | type= Boolean
 auto_light_activation:false
-#Should runes be rendered? (If true they will only render in first person) | default= true | type= Boolean
-light_runes:true
-#How many seconds should the runes last on screen? | default= 3 | type= Integer
-light_runes_duration:3
 #Should the light activation be locked by default? (Unless you use a command players won't be able to use lights) | default= false | type= Boolean
 light_locked_default:false
 #Should eating a Luxintus berry unlocked the light? | default= true | type= Boolean
 unlock_with_luxintus:true
 #Should a player that is not an explicit ALLY be considered an ENEMY? | default= false | type= Boolean
 not_ally_then_enemy:false
+#When using world protector mods, should the light be activatable by default? If false, you'll need to create regions where the it's activatable through world protector mods' flags | default= true | type= Boolean
+light_default_status:true
 #How many blocks should be passed before a fall is considered very high? 10 blocks added per level of Feather Falling | default= 25 | type= Integer
 fall_trigger:25
-
+#The radius of blocks to check when searching for blocks to fulfill light trigger conditions. Ex: checking fire blocks for triggering blazing light. WARNING! Could lead to a lot of lag at high values! | default= 3 | type= Integer
+trigger_block_radius:3
+#Multiplies the duration of the cooldown when a light charge has been used to force activate a light. Cannot go below 1.2 | default= 2.5 | type= Double
+used_charge_cooldown_multiplier:2.5
+#Can a player have 0 as a max light charges value? Note: won't change for players that already have a light, they will need to reset it | default= true | type= Boolean
+allow_max_charge_0:true
+#Can a player have 8 as a max light charges value? Note: won't change for players that already have a light, they will need to reset it | default= true | type= Boolean
+allow_max_charge_8:true
+#If true will bypass the requirement of having to activate the light naturally before using a light charge | default= false | type= Boolean
+bypass_natural_trigger:false
+#If Factions is installed, who can activate a light in a faction territory? Options: EVERYONE, MEMBER, OWNER, LEADER, COMMANDER, GUEST, ALLIES, ENEMIES. The last two include members as well. | default= EVERYONE | type= String
+light_usable_in_faction:EVERYONE
 ```
 </details>
 
@@ -473,5 +491,53 @@ aqua_allies_drowning:1
 aqua_allies_ally_drowning:1
 #The contribution to the trigger threshold when the aqua light conditions are met | default= 3 | type= Integer
 aqua_allies_conditions:3
+```
+</details>
+
+
+
+## Client Config (You can edit this with a GUI using ModMenu and YACL)
+<details>
+ <summary>Show lightwithin_config.yml</summary>
+
+```yaml
+#The version of the config. DO NOT CHANGE IT :D | default= 1 | type= Integer
+version:1
+
+#This config file lets you modify client rendering options, such as displaying the light ready icon in a different location or hiding it
+#The maximum x and y coordinates of your screen could not be determined. Delete, than reload the config with the '/light_client reload' command to try again!
+
+#The x coordinate of the light ready icon position on your screen. A value of 0 corresponds to left side. | default= 10 | type= Integer
+light_ready_icon_x:10
+#The y coordinate of the light ready icon position on your screen. A value of 0 corresponds to top side. | default= 10 | type= Integer
+light_ready_icon_y:10
+#The x coordinate of the light charge icon position on your screen. A value of 0 corresponds to left side. | default= 10 | type= Integer
+light_charge_icon_x:10
+#The y coordinate of the light charge icon position on your screen. A value of 0 corresponds to top side. | default= 10 | type= Integer
+light_charge_icon_y:10
+#Make this number bigger to make the light ready icon bigger, make it smaller to have a smaller light icon! | default= 1.0 | type= Double
+light_ready_scale_factor:1.0
+#Make this number bigger to make the light charge icon bigger, make it smaller to have a smaller light icon! | default= 1.0 | type= Double
+light_charge_scale_factor:1.0
+#The position of the light ready icon using presets, such as CENTER, TOP/BOTTOM LEFT/RIGHT etc | default= TOP_LEFT | type= String
+light_ready_preset:TOP_LEFT
+#The position of the light charge icon using presets, such as CENTER, TOP/BOTTOM LEFT/RIGHT etc | default= TOP_LEFT | type= String
+light_charge_preset:TOP_LEFT
+
+#Hide the light charges icon, but still displays the light ready one, or the error one if you do something that's not allowed | default= false | type= Boolean
+hide_light_charge_icon:false
+#See players that have light charges ready glow like a GlowSquid | default= true | type= Boolean
+show_charged_player_glow:true
+#Setting this value to false will disable runes from rendering even in first person | default= true | type= Boolean
+show_runes:false
+#How many seconds should the runes last on screen? | default= 3 | type= Integer
+show_runes_for:3
+#Scale of the item or target icons displayed after interacting with the Luxcognita berry | default= 5.0 | type= Double
+ingredient_target_scale:5.0
+#How many seconds should the item and target icons last on screen? | default= 5 | type= Integer
+show_ingredient_target_for:5
+#Setting this value to true will activate your light as soon as it's ready. WARNING: it may be disabled by the server! | default= false | type= Boolean
+auto_light_activation:false
+
 ```
 </details>
