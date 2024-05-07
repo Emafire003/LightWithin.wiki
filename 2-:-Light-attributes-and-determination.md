@@ -34,3 +34,7 @@ It's a number from `1-16` (1-F hexadecimal) and it also multiplied by a factor o
 
 ### Cooldown
 This is the amount of time required to be able to trigger your light again. A number from `10-170` in seconds, going 10 by 10. It is represent as a status effect of a pale light with a small clock, and no milk won't get rid of it. You can also set a multiplier if you want to make it shorter or longer in the config file.
+
+
+### Max LightCharges
+This is maximum number of light charges that a player can store in a given time. It ranges from `0-8` and optionally you can cut the lowest and higher value in the config making it range from `1-7`.
