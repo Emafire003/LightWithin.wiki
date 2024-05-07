@@ -11,6 +11,8 @@ Having said this, here are all the details regarding the multiple light types of
 
 **Trigger actions**: Getting attacked
 
+**BottledLight ingredient**: `minecraft:golden_apple`
+
 **Conditions:** 
 - **`SELF`**: `Low Health`, `Very low Health`, `Poisoned`, `Low armor durability`, `Surrounded`
 - **`ALLIES`**: `Ally's low Health`, `Very low Health`, `Ally Poisoned`, `Ally low armor durability`, `Surrounded`
@@ -36,6 +38,8 @@ Having said this, here are all the details regarding the multiple light types of
 **Possible Target  Types:** `SELF`, `ALLIES`, `VARIANT`
 
 **Trigger actions**: Getting attacked
+
+**BottledLight ingredient**: `minecraft:turtule_scute` (just scute pre-1.20.5)
 
 **Conditions:** 
 - **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`
@@ -63,7 +67,9 @@ A little old
 
 **Possible Target  Types:** `SELF`, `ALLIES`, `VARIANT`
 
-**Trigger actions**: Attacking, Ally getting attacked, 
+**Trigger actions**: Attacking, Ally getting attacked
+
+**BottledLight ingredient**: `minecraft:blaze_powder`
 
 **Conditions:** 
 - **`SELF`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`
@@ -91,6 +97,8 @@ A bit old
 **Possible Target  Types:** `ENEMIES`, `ALL`
 
 **Trigger actions**: Attacking, Burning, Ally dying, Ally getting attacked
+
+**BottledLight ingredient**: `minecraft:fire_charge`
 
 **Conditions:** 
 - **`ENEMIES`**: `Very low Health`, `Low armor durability`, `Ally low armor durability`, `Surrounded`, `Blazing conditions`, `Being on fire`
@@ -130,6 +138,8 @@ Moreover, there is chance (10%) to make a critical hit. If this happens, the tar
 
 **Trigger actions**: Getting attacked, Freezing, Ally dying
 
+**BottledLight ingredient**: `minecraft:snowball`
+
 **Conditions:** 
 - **`ENEMIES`**: `Very low health`, `Allies low health`, `Ally low armor durability`, `Low armor durability`, `Surrounded`, `Freezing,` `Frost conditions`
 - **`ALL`**: `Low Health`, `Very low Health`, `Low armor durability`, `Surrounded`, `Freezing,` `Frost conditions`
@@ -167,6 +177,8 @@ A snowflake of particles will also spawn around the caster, along with Frost lig
 
 **Trigger actions**: Getting attacked
 
+**BottledLight ingredient**: `minecraft:mossy_cobblestone`
+
 **Conditions:** 
 - **`ENEMIES`**: `Very low health`, `Allies low health`, `Surrounded`, `Earthen conditions`
 - **`VARIANT`**: `Ally's Low Health`, `Very low Health`, `Surrounded`, `Earthen conditions`
@@ -192,10 +204,11 @@ Earthen conditions:
 
 ## ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9) Wind Light ![wind_light](https://github.com/Emafire003/LightWithin/assets/29462910/738cf4da-0ff5-4271-b63c-5cd3822576e9)
 
-
 **Possible Target  Types:** `SELF`, `ALLIES`, `VARIANT`
 
 **Trigger actions**: Getting attacked, Falling, Ally dying
+
+**BottledLight ingredient**: `minecraft:feather`, `minecraft:windcharge` in 1.21+
 
 **Conditions:** 
 - **`SELF`**: `Low Health`, `Very low Health`, `Falling`, `Falling a lot`, `Surrounded`, `Wind conditions`
@@ -223,6 +236,8 @@ Wind conditions:
 **Possible Target Types:** `ENEMIES`, `ALL`, `ALLIES`, `SELF`
 
 **Trigger actions**: Attacking, Drowning, Ally dying, Ally getting attacked
+
+**BottledLight ingredient**: `minecraft:seagrass`
 
 **Conditions:** 
 - **`ENEMIES`**: `Low Health`, `Very low health`, `Ally low armor durability`, `Surrounded`, `Drowning`, `Aqua conditions`
@@ -262,6 +277,9 @@ The blocks and items are configurable in the Trigger config file!
 **Possible Target  Types:** `ALL`
 
 **Trigger actions**: Getting attacked, a frog attacking you, a frog getting attacked
+
+
+**BottledLight ingredient**: Any froglight
 
 **Conditions:** 
 - **`ALL`**: `Low Health`, `Surrounded`
