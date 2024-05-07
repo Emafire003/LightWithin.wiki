@@ -33,6 +33,8 @@ With this command you can get information of a player's light attributes. The fi
 - `duration` of the light
 - `cooldown` of the light
 - `locked` status of the light
+- `hasNaturallyTriggered` status of the light
+- `max_charges` of the light
 
 - `lights` gives you info about the currently usable lights. (Deprecated, will remove it probably)
 
@@ -49,6 +51,7 @@ This command allows you to randomly change the `target`'s attributes, by generat
 - `power` to reroll the power of the light
 - `duration` to reroll the duration of the light
 - `cooldown` to reroll the cooldown of the light
+- `max_charges` to reroll max number of light charges
 
 ## /light activate < target > [ delay ]
 **Permission required:** `lightwithin.commands.activate`
