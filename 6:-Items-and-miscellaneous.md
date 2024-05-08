@@ -24,7 +24,7 @@ This berry will read your InnerLight, and tell you its secrets. When you eat a m
 
 <details>
   <summary>Show Demo</summary>
-  
+  https://github.com/Emafire003/LightWithin/assets/29462910/d8ed7f74-0921-4dc4-9d04-e2c6cddbabb3
 </details>
 
 ### The chances of finding each berry and where
