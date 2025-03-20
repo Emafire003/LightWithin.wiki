@@ -1,3 +1,5 @@
+Please use the updated version over on [ModdedMc](https://moddedmc.wiki/en/project/lightwithin/)!
+
 # How to activate your InnerLight
 No need to find nirvana or anything.
 
