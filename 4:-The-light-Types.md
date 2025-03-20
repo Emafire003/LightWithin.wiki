@@ -1,3 +1,4 @@
+# Please use the updated version over on [ModdedMc](https://moddedmc.wiki/en/project/lightwithin/)!
 These are the core of the light and the mod, they are the main abilities that you activate and correspond to much of the fancy things happening around you. Beacuse of this, I suggest that instead of reading trough this you just play with the mod, and find out which light you have by "randomly" triggering it while playing. At least that's how it would work in my head. 
 
 The factors specified in the **Conditions** don't all have to happen at the same time, a combination of them, or even just one in some cases may be enough to trigger it.
