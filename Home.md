@@ -1,2 +1,2 @@
 # Welcome to the LightWithin wiki!
-In this wiki you will learn all about the mod! Use the sidebar on the right to navigate between the pages! If you don't know what this mod is about, please go over the [main page](https://github.com/Emafire003/LightWithin) and the come back here!
+Please use the updated version over on [ModdedMc](https://moddedmc.wiki/en/project/lightwithin/)!
