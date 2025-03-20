@@ -1,3 +1,5 @@
+Please use the updated version over on [ModdedMc](https://moddedmc.wiki/en/project/lightwithin/)!
+
 # Lux berries
 These peculiar berries are rare items that help the player to know, use, and change their light. They can be found in treasures chest in some dungeons and structures, and they are quite rare. No one has discovered how to plant or grow them yet.
 
